@@ -13,3 +13,7 @@ Model:
 We use Qwen2.5-1.5B-Instruct, a pretrained multilingual language model that can translate between different languages, answer questions, and follow instructions. We will compare its responses to the original questions and differently framed versions to investigate how wording affects its answers.
 
 Model link: https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
+
+Midpoint Update Video      https://drive.google.com/file/d/104xNmJ2jGHUBR6xgnEVgS-7JjaHkjQv2/view
+
+Final Presentation Video   https://drive.google.com/file/d/1MOhbFR08Nwpp-_j2nDrJUry1m6ZEMkdj/view
