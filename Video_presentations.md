@@ -4,4 +4,4 @@
 
 # Phase II – End Of Phase II Progress Video
 
-[Phase IT presentation](https://drive.google.com/file/d/1MOhbFR08Nwpp-_j2nDrJUry1m6ZEMkdj/view?usp=sharing)
+[Phase II presentation](https://drive.google.com/file/d/1MOhbFR08Nwpp-_j2nDrJUry1m6ZEMkdj/view?usp=sharing)
