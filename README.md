@@ -17,3 +17,7 @@ Model link: https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
 Midpoint Update Video      https://drive.google.com/file/d/104xNmJ2jGHUBR6xgnEVgS-7JjaHkjQv2/view
 
 Final Presentation Video   https://drive.google.com/file/d/1MOhbFR08Nwpp-_j2nDrJUry1m6ZEMkdj/view
+
+Updated Final Presentation Video (both phases and both pairs, ~10 min)   https://drive.google.com/file/d/1cE1WWqY4k_vFSuH5n1sqJdSQkIvihOQo/view
+
+Final Presentation Slides   [Final_Presentation.pdf](Final_Presentation.pdf)
